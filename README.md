@@ -145,3 +145,8 @@ Potential improvements:
 - Engineer additional features from engine, transmission, brand/model combinations, and vehicle age.
 - Save the best trained model and preprocessing pipeline for reuse.
 - Add charts for residual analysis, prediction error distribution, and feature importance where applicable.
+
+### Offline preprocessing regression tests
+
+After installing requirements.txt, run `python -m unittest discover -s tests -p 'test_engine_size.py' -v`.
+These tests use small synthetic engine descriptions; no dataset or training is needed.

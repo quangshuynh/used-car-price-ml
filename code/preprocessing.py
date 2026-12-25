@@ -101,7 +101,7 @@ def extract_engine_size(engine_value: str) -> float:
     """
     if pd.isna(engine_value):
         return None
-    match = re.search(r"(\d+(\.\d+)?)L", str(engine_value))
+    match = re.search(r"(?<![\w.])(\d+(?:\.\d+)?)\s*[lL]\b", str(engine_value))
     if match:
         return float(match.group(1))
     return None
