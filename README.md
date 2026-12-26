@@ -150,3 +150,9 @@ Potential improvements:
 
 After installing requirements.txt, run `python -m unittest discover -s tests -p 'test_engine_size.py' -v`.
 These tests use small synthetic engine descriptions; no dataset or training is needed.
+
+### Offline evaluation regression tests
+
+After installing requirements.txt, run `python -m unittest discover -s tests -p 'test_evaluate.py' -v`.
+The tests compare raw prices with their log1p equivalents and perfect predictions;
+they do not download data or train a model.
